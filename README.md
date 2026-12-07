@@ -129,7 +129,7 @@ No API keys or secrets are required by the current application.
 - Predictions use **pre-match features only** (`batting_team`, `bowling_team`, `venue`, `toss_winner`, `toss_decision`) derived consistently from Team 1, Team 2, Toss Winner, and Toss Decision.
 - Probabilities are statistical estimates and do not guarantee match outcomes.
 
-- ## License
+ ## License
 
 This project's source code is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file for details.
 
