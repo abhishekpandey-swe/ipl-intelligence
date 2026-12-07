@@ -124,6 +124,16 @@ streamlit run app.py
 
 No API keys or secrets are required by the current application.
 
+## License
+
+This project's source code is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file for details.
+
+Copyright © 2026 Abhishek Pandey.
+
+The original project branding, logos, and proprietary artwork are excluded from the open-source license and remain the intellectual property of their respective owners.
+
+Contributions, improvements, and feature suggestions are welcome.
+
 ## Notes
 
 - Predictions use **pre-match features only** (`batting_team`, `bowling_team`, `venue`, `toss_winner`, `toss_decision`) derived consistently from Team 1, Team 2, Toss Winner, and Toss Decision.
