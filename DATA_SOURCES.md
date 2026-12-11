@@ -7,8 +7,7 @@
 - Coverage: 2008 through 3 June 2025
 - Grain: one row per IPL match
 - Fields used: match date, teams, venue, toss, winner and season
-- Limitations: no ball-by-ball records, playing XI, player batting statistics, player bowling statistics or player identity registry
-
+- Limitations: no ball-by-ball records, playing XI, player batting statistics, player bowling statistics or player identity registry.
 The player-of-match field in the current CSV contains numeric source references in the inspected data. It does not provide a player name or verified player profile.
 
 ## Optional data ingestion
